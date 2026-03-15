@@ -1,0 +1,95 @@
+{
+  "numTotalTests": 8,
+  "numPassedTests": 0,
+  "numFailedTests": 8,
+  "testResults": [
+    {
+      "testFilePath": "/app/tests/integration/geospatial-search.test.js",
+      "numPassingTests": 0,
+      "numFailingTests": 2,
+      "status": "failed",
+      "assertionResults": [
+        {
+          "fullName": "Geospatial Search filters properties by radius from map center",
+          "status": "failed"
+        },
+        {
+          "fullName": "Geospatial Search filters properties inside a drawn polygon boundary",
+          "status": "failed"
+        }
+      ]
+    },
+    {
+      "testFilePath": "/app/tests/integration/saved-searches.test.js",
+      "numPassingTests": 0,
+      "numFailingTests": 1,
+      "status": "failed",
+      "assertionResults": [
+        {
+          "fullName": "Saved Searches saves and loads search criteria including map state",
+          "status": "failed"
+        }
+      ]
+    },
+    {
+      "testFilePath": "/app/tests/integration/property-filtering.test.js",
+      "numPassingTests": 0,
+      "numFailingTests": 1,
+      "status": "failed",
+      "assertionResults": [
+        {
+          "fullName": "Property Filtering applies price and bedroom filters",
+          "status": "failed"
+        }
+      ]
+    },
+    {
+      "testFilePath": "/app/tests/integration/location-autocomplete.test.js",
+      "numPassingTests": 0,
+      "numFailingTests": 1,
+      "status": "failed",
+      "assertionResults": [
+        {
+          "fullName": "Location Autocomplete should center the map when an autocomplete suggestion is selected",
+          "status": "failed"
+        }
+      ]
+    },
+    {
+      "testFilePath": "/app/tests/integration/map-interactions.test.js",
+      "numPassingTests": 0,
+      "numFailingTests": 1,
+      "status": "failed",
+      "assertionResults": [
+        {
+          "fullName": "Map Interactions highlights the property card when its marker is clicked",
+          "status": "failed"
+        }
+      ]
+    },
+    {
+      "testFilePath": "/app/tests/integration/amenities-distance.test.js",
+      "numPassingTests": 0,
+      "numFailingTests": 1,
+      "status": "failed",
+      "assertionResults": [
+        {
+          "fullName": "Nearby Amenities Distance shows correct distance for a known property-amenity pair",
+          "status": "failed"
+        }
+      ]
+    },
+    {
+      "testFilePath": "/app/tests/integration/map-initialization.test.js",
+      "numPassingTests": 0,
+      "numFailingTests": 1,
+      "status": "failed",
+      "assertionResults": [
+        {
+          "fullName": "Map Initialization should load the properties map and markers",
+          "status": "failed"
+        }
+      ]
+    }
+  ]
+}
